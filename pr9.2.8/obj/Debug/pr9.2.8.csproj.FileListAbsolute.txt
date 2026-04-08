@@ -1,0 +1,10 @@
+C:\grachev\pr9.2.8\obj\Debug\pr9.2.8.csproj.AssemblyReference.cache
+C:\grachev\pr9.2.8\obj\Debug\pr9._2._8.Form1.resources
+C:\grachev\pr9.2.8\obj\Debug\pr9._2._8.Properties.Resources.resources
+C:\grachev\pr9.2.8\obj\Debug\pr9.2.8.csproj.GenerateResource.cache
+C:\grachev\pr9.2.8\obj\Debug\pr9.2.8.csproj.CoreCompileInputs.cache
+C:\grachev\pr9.2.8\bin\Debug\pr9.2.8.exe.config
+C:\grachev\pr9.2.8\bin\Debug\pr9.2.8.exe
+C:\grachev\pr9.2.8\bin\Debug\pr9.2.8.pdb
+C:\grachev\pr9.2.8\obj\Debug\pr9.2.8.exe
+C:\grachev\pr9.2.8\obj\Debug\pr9.2.8.pdb
